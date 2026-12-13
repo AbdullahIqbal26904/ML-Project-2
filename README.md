@@ -99,5 +99,5 @@ docker compose up -d --build
 - Top-3 feature agreement, directional agreement on shared features, rank correlation.
 - Plain-language summary and limitations for non-technical users.
 
-## Team & AI use
-See the report for individual contributions and the AI-tool declaration.
+## Author & AI use
+Individual project by Abdullah Iqbal (26904). See the report (§4) for the AI-tool declaration.

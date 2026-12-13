@@ -1,7 +1,7 @@
 # Building and Deploying an Explainable ML Application: Bank-Account Fraud Detection
 
 **Course:** Machine Learning (Masters in AI). Project 2\
-**Team:** 26904\
+**Author:** Abdullah Iqbal (26904), individual submission\
 **Deployed app:** <https://fraud.189-31-47-124.sslip.io> · **GitHub:** <https://github.com/AbdullahIqbal26904/ML-Project-2>
 
 ---
@@ -377,9 +377,10 @@ VPS: Caddy (HTTPS) ─► Docker ─ app/streamlit_app.py ─ st.cache_resource 
 ## 4. Links and team notes
 * **App:** <https://fraud.189-31-47-124.sslip.io>
 * **Repository:** <https://github.com/AbdullahIqbal26904/ML-Project-2>
-* **Contributions:** {{member 1}}: … · {{member 2}}: … · {{member 3}}: …
-* **AI tools declaration:** We used Claude Code (Anthropic) as a coding assistant to help plan the project, draft the notebooks,
-  application code and README, and draft this report from our experiment outputs. The team ran all experiments, checked every result
+* **Contributions:** this was an individual project. Abdullah Iqbal (26904) did all of the work: data preparation and EDA, model
+  training and tuning, the explanation pipeline and its evaluation, the Streamlit app, deployment, and this report.
+* **AI tools declaration:** I used Claude Code (Anthropic) as a coding assistant to help plan the project, draft the notebooks,
+  application code and README, and draft this report from my experiment outputs. I ran all experiments, checked every result
   against the generated output files, and can explain the implementation, results and interpretations.
 
 ## References
