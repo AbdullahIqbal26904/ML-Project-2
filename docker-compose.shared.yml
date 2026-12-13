@@ -1,0 +1,32 @@
+# App-only stack for a server that ALREADY runs another site with its own reverse proxy on ports 80/443
+# (here: the Caddy container of another Compose project). No Caddy of our own.
+#
+# The app joins the existing proxy's Docker network, so that proxy can reach it by container name:
+#     reverse_proxy baf-app:8501
+# PROXY_NETWORK in .env must be that network's name (`docker inspect <caddy-container>` → Networks).
+#
+#   docker compose -f docker-compose.shared.yml up -d --build
+#
+# It is also published on 127.0.0.1:8502 for health checks from the server itself. To expose it directly on
+# http://<VPS-IP>:8502 (no domain), set APP_BIND=0.0.0.0 in .env and open the port in the firewall.
+services:
+  # NOT named "app": the service name becomes a DNS alias on the shared network, and the other project's
+  # Caddy already proxies to its own service called "app".
+  baf-app:
+    build: .
+    image: baf-fraud-xai:latest
+    container_name: baf-app
+    restart: unless-stopped
+    ports:
+      - "${APP_BIND:-127.0.0.1}:${APP_PORT:-8502}:8501"
+    networks:
+      - proxy
+    mem_limit: 2g
+    logging:
+      driver: json-file
+      options: { max-size: "10m", max-file: "3" }
+
+networks:
+  proxy:
+    external: true
+    name: ${PROXY_NETWORK:?set PROXY_NETWORK in .env to the existing proxy's Docker network}

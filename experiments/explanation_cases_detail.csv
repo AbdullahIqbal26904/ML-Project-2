@@ -1,0 +1,88 @@
+case,obs,feature,raw_value,lime_weight,lime_rule,shap_value
+high_fidelity_strong_agreement,39,income,0.6000000000000001,-0.0033512908088418458,0.30 < income <= 0.60,-0.00266594670890945
+high_fidelity_strong_agreement,39,name_email_similarity,0.8646714888398914,-0.004422380202871945,name_email_similarity > 0.77,-0.0103953281583619
+high_fidelity_strong_agreement,39,prev_address_months_count,-1,0.009163615965440288,prev_address_months_count <= -1.00,0.006365012617480684
+high_fidelity_strong_agreement,39,current_address_months_count,169,-0.0007592680133011383,current_address_months_count > 133.00,-0.0008649341314594819
+high_fidelity_strong_agreement,39,customer_age,50,0.0029504727952937536,customer_age > 40.00,0.007228034993955338
+high_fidelity_strong_agreement,39,days_since_request,0.0006962233939546,-6.590708589846178e-05,days_since_request <= 0.01,0.0054527858412228465
+high_fidelity_strong_agreement,39,intended_balcon_amount,-0.8557202237916413,0.0039252912690894105,-1.17 < intended_balcon_amount <= -0.79,0.0016863241659861902
+high_fidelity_strong_agreement,39,payment_type,AB,-0.0003471465201076332,payment_type=AB,-0.0002904491577762315
+high_fidelity_strong_agreement,39,zip_count_4w,1642,0.0013406861801528232,1413.50 < zip_count_4w <= 2158.25,0.002147564528984314
+high_fidelity_strong_agreement,39,velocity_6h,854.8823808533133,0.002150661595469752,velocity_6h <= 4163.44,0.0026552989878883414
+high_fidelity_strong_agreement,39,velocity_24h,3066.9762519791498,-0.0018976934061813952,velocity_24h <= 4263.32,-0.0013841690415826305
+high_fidelity_strong_agreement,39,velocity_4w,3842.3442799748873,-0.001365488758979771,velocity_4w <= 4878.15,0.01300995173171092
+high_fidelity_strong_agreement,39,bank_branch_count_8w,7,-0.0013048251877885374,1.00 < bank_branch_count_8w <= 10.00,-0.007817367427270737
+high_fidelity_strong_agreement,39,date_of_birth_distinct_emails_4w,5,0.006215804980407109,date_of_birth_distinct_emails_4w <= 6.00,-0.001193443068466666
+high_fidelity_strong_agreement,39,employment_status,CA,0.005832272996427196,employment_status=CA,0.0029805585536539347
+high_fidelity_strong_agreement,39,credit_risk_score,336,0.005456642118842043,credit_risk_score > 173.00,0.02743724515713424
+high_fidelity_strong_agreement,39,email_is_free,1,0.006595468691219369,email_is_free=1,0.0064734560941800455
+high_fidelity_strong_agreement,39,housing_status,BA,0.01728935389562873,housing_status=BA,0.018899707438000055
+high_fidelity_strong_agreement,39,phone_home_valid,0,0.009583074012480368,phone_home_valid=0,0.011682955715067188
+high_fidelity_strong_agreement,39,phone_mobile_valid,1,-0.004139516463899606,phone_mobile_valid=1,-0.0013294845320344431
+high_fidelity_strong_agreement,39,bank_months_count,5,-0.00038081008168537237,-1.00 < bank_months_count <= 5.00,-0.0033959697388711517
+high_fidelity_strong_agreement,39,has_other_cards,0,0.009643761881520323,has_other_cards=0,0.006618585137187749
+high_fidelity_strong_agreement,39,proposed_credit_limit,1500.0,0.0009390570631414532,proposed_credit_limit > 510.00,0.002031381183923654
+high_fidelity_strong_agreement,39,foreign_request,0,-0.014291759992594197,foreign_request=0,-0.00015072514945799797
+high_fidelity_strong_agreement,39,source,INTERNET,-0.004069504109484948,source=INTERNET,0.0
+high_fidelity_strong_agreement,39,session_length_in_minutes,12.641657606113982,0.0016602695680071027,session_length_in_minutes > 9.07,-0.007844412960612323
+high_fidelity_strong_agreement,39,device_os,windows,0.013870827359218022,device_os=windows,0.021318969276144496
+high_fidelity_strong_agreement,39,keep_alive_session,1,-0.008048498374896408,keep_alive_session=1,-0.010328832830951722
+high_fidelity_strong_agreement,39,device_distinct_emails_8w,1,-0.008228250316820201,device_distinct_emails_8w <= 1.00,-0.00032267534259963315
+low_lime_fidelity,1,income,0.3,-0.005820452772511242,income <= 0.30,-0.001045180299355195
+low_lime_fidelity,1,name_email_similarity,0.3025135528689361,-0.003154495961385603,0.24 < name_email_similarity <= 0.51,-0.0003616645006213295
+low_lime_fidelity,1,prev_address_months_count,31,-0.008704900261034888,prev_address_months_count > 14.00,-0.0026265558579344496
+low_lime_fidelity,1,current_address_months_count,9,-0.0035677586250892055,current_address_months_count <= 19.00,-0.0017279099945444337
+low_lime_fidelity,1,customer_age,30,0.00010252920409705543,20.00 < customer_age <= 30.00,-0.0001901282038833744
+low_lime_fidelity,1,days_since_request,0.0049897455923901,0.0012773767329902945,days_since_request <= 0.01,0.00027900481572026706
+low_lime_fidelity,1,intended_balcon_amount,-1.7166628259727952,0.006250343901764178,intended_balcon_amount <= -1.17,0.0005499631552013505
+low_lime_fidelity,1,payment_type,AC,-0.00044116097656871165,payment_type=AC,6.322473718918797e-05
+low_lime_fidelity,1,zip_count_4w,2412,0.0006310921489736973,zip_count_4w > 2158.25,0.00037906415606366083
+low_lime_fidelity,1,velocity_6h,2338.9252472614626,0.000547758230102793,velocity_6h <= 4163.44,0.0003088287094059257
+low_lime_fidelity,1,velocity_24h,2962.316784795713,-0.0001488318760521324,velocity_24h <= 4263.32,-0.00014003433689962369
+low_lime_fidelity,1,velocity_4w,4147.871651217492,-0.0020703911449538783,velocity_4w <= 4878.15,9.734026769474858e-05
+low_lime_fidelity,1,bank_branch_count_8w,0,0.004830158658436287,bank_branch_count_8w <= 1.00,0.0005204858177002867
+low_lime_fidelity,1,date_of_birth_distinct_emails_4w,7,-0.0012255087848699199,6.00 < date_of_birth_distinct_emails_4w <= 10.00,-0.0003467806038063366
+low_lime_fidelity,1,employment_status,CA,0.005096420128944291,employment_status=CA,0.00029363124396714014
+low_lime_fidelity,1,credit_risk_score,165,-0.0009671295590216258,117.00 < credit_risk_score <= 173.00,8.039929779997626e-05
+low_lime_fidelity,1,email_is_free,1,0.008107481535586098,email_is_free=1,0.00053913401914099
+low_lime_fidelity,1,housing_status,BB,-0.0047202601524934515,housing_status=BB,-0.0018120099707066436
+low_lime_fidelity,1,phone_home_valid,1,-0.008855814161850639,phone_home_valid=1,-0.0015946569850546649
+low_lime_fidelity,1,phone_mobile_valid,1,-0.001633109004553804,phone_mobile_valid=1,-0.00020462736217256438
+low_lime_fidelity,1,bank_months_count,-1,0.0006002722025215851,bank_months_count <= -1.00,7.858443090627294e-06
+low_lime_fidelity,1,has_other_cards,0,0.01031912530517822,has_other_cards=0,0.0003981255887401667
+low_lime_fidelity,1,proposed_credit_limit,200.0,0.0002099001004342926,proposed_credit_limit <= 200.00,-0.0004851333183500379
+low_lime_fidelity,1,foreign_request,0,-0.0050472936402917905,foreign_request=0,-1.3018382031817271e-05
+low_lime_fidelity,1,source,INTERNET,0.004520908335631449,source=INTERNET,0.0
+low_lime_fidelity,1,session_length_in_minutes,2.142359854618806,-0.001991704072960628,session_length_in_minutes <= 3.44,9.206175983831213e-05
+low_lime_fidelity,1,device_os,other,-0.005204540577008436,device_os=other,-0.0013629309794766168
+low_lime_fidelity,1,keep_alive_session,1,-0.009563915156846826,keep_alive_session=1,-0.0011601076237910152
+low_lime_fidelity,1,device_distinct_emails_8w,1,-0.00984764759179442,device_distinct_emails_8w <= 1.00,-3.969806389681346e-05
+substantial_disagreement,29,income,0.6000000000000001,-0.00304465634384887,0.30 < income <= 0.60,-0.0010655885905121423
+substantial_disagreement,29,name_email_similarity,0.6331185504756629,-0.0030330534379915436,0.51 < name_email_similarity <= 0.77,-0.0018306864060195272
+substantial_disagreement,29,prev_address_months_count,-1,0.008667447468339853,prev_address_months_count <= -1.00,0.0013878321734443649
+substantial_disagreement,29,current_address_months_count,188,-0.0006089443190522487,current_address_months_count > 133.00,-0.0009320823623741395
+substantial_disagreement,29,customer_age,20,-0.001985582662542663,customer_age <= 20.00,-0.0016814685812238897
+substantial_disagreement,29,days_since_request,0.0151042856312248,-0.0017455174319986801,0.01 < days_since_request <= 0.02,-0.000249400660357889
+substantial_disagreement,29,intended_balcon_amount,-0.6113005768852058,-0.004252781031562891,-0.79 < intended_balcon_amount <= 7.98,-0.00028267106080410233
+substantial_disagreement,29,payment_type,AC,0.0010179362702361998,payment_type=AC,0.00013469039409060629
+substantial_disagreement,29,zip_count_4w,1674,0.001003463177169262,1413.50 < zip_count_4w <= 2158.25,0.0005729275647064219
+substantial_disagreement,29,velocity_6h,3426.6634384604736,0.0013206805979623028,velocity_6h <= 4163.44,-0.00029403882676142326
+substantial_disagreement,29,velocity_24h,2261.215081557517,-0.0015230184329374863,velocity_24h <= 4263.32,0.0009604742051271221
+substantial_disagreement,29,velocity_4w,3180.2560783225604,-0.0012489206806036732,velocity_4w <= 4878.15,0.0011603234687563658
+substantial_disagreement,29,bank_branch_count_8w,0,0.004396238492764693,bank_branch_count_8w <= 1.00,0.0019063323964693395
+substantial_disagreement,29,date_of_birth_distinct_emails_4w,2,0.003124778437140624,date_of_birth_distinct_emails_4w <= 6.00,0.0036515538744832637
+substantial_disagreement,29,employment_status,CA,0.004767532129408214,employment_status=CA,0.000727077800847933
+substantial_disagreement,29,credit_risk_score,93,-0.0016344544744143063,73.00 < credit_risk_score <= 117.00,-0.000555076686729954
+substantial_disagreement,29,email_is_free,0,-0.006136211744119587,email_is_free=0,-0.002643709462447819
+substantial_disagreement,29,housing_status,BB,-0.0034806697852307915,housing_status=BB,-0.0035220986245166255
+substantial_disagreement,29,phone_home_valid,0,0.009002821743061174,phone_home_valid=0,0.0025461968830071567
+substantial_disagreement,29,phone_mobile_valid,1,-0.0019335404513480179,phone_mobile_valid=1,-0.00025580855423125686
+substantial_disagreement,29,bank_months_count,-1,0.0006972015928834274,bank_months_count <= -1.00,0.000346312484835615
+substantial_disagreement,29,has_other_cards,0,0.009375070450094383,has_other_cards=0,0.0010886774049937468
+substantial_disagreement,29,proposed_credit_limit,200.0,0.0009572320935071166,proposed_credit_limit <= 200.00,-0.0009967457637976432
+substantial_disagreement,29,foreign_request,0,-0.004979394668660496,foreign_request=0,-4.65957531945932e-05
+substantial_disagreement,29,source,INTERNET,-0.009709114473475722,source=INTERNET,0.0
+substantial_disagreement,29,session_length_in_minutes,1.5424920536670348,-0.002309974077254998,session_length_in_minutes <= 3.44,0.0005165630194982968
+substantial_disagreement,29,device_os,linux,-0.007623578760296966,device_os=linux,-0.004876415256662812
+substantial_disagreement,29,keep_alive_session,0,0.008675987835666643,keep_alive_session=0,0.002194356826054412
+substantial_disagreement,29,device_distinct_emails_8w,1,-0.006807109430719873,device_distinct_emails_8w <= 1.00,-8.420039990222994e-05

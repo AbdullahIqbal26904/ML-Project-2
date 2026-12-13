@@ -1,0 +1,41 @@
+# Production stack for a VPS: Streamlit app behind Caddy (reverse proxy + automatic HTTPS).
+#   cp .env.example .env    # set DOMAIN (or leave it unset to serve plain HTTP on the server IP)
+#   docker compose up -d --build
+services:
+  app:
+    build: .
+    image: baf-fraud-xai:latest
+    container_name: baf-app
+    restart: unless-stopped
+    expose:
+      - "8501"            # only reachable through Caddy, not from the internet
+    mem_limit: 2g
+    logging:
+      driver: json-file
+      options: { max-size: "10m", max-file: "3" }
+
+  caddy:
+    image: caddy:2-alpine
+    container_name: baf-caddy
+    restart: unless-stopped
+    depends_on:
+      app:
+        condition: service_healthy
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    environment:
+      # a domain name -> automatic Let's Encrypt HTTPS; ":80" -> plain HTTP on the server IP
+      DOMAIN: ${DOMAIN:-:80}
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data          # certificates (keep this volume!)
+      - caddy_config:/config
+    logging:
+      driver: json-file
+      options: { max-size: "10m", max-file: "3" }
+
+volumes:
+  caddy_data:
+  caddy_config:

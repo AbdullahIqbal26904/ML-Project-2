@@ -1,0 +1,80 @@
+{
+  "high_fidelity_strong_agreement": {
+    "obs": 39,
+    "test_row": 8606,
+    "fraud_label": 0,
+    "model_proba": 0.09838906675577164,
+    "flagged": 1,
+    "lime_r2": 0.32449380028294883,
+    "lime_local_pred": 0.05430967485695829,
+    "lime_abs_gap": 0.044079391898813346,
+    "shap_base_value": 0.010384904073920407,
+    "shap_reconstructed": 0.09838899724808603,
+    "shap_abs_error": 6.950768560720633e-08,
+    "top3_lime": "housing_status, foreign_request, device_os",
+    "top3_shap": "credit_risk_score, device_os, housing_status",
+    "shared_top3": "housing_status, device_os",
+    "top3_agreement": 0.6666666666666666,
+    "direction_agreement": 1.0,
+    "spearman_abs_importance": 0.2507389162561577,
+    "direction_by_feature": {
+      "housing_status": true,
+      "device_os": true
+    },
+    "lime_rules_top5": {
+      "housing_status": "housing_status=BA",
+      "foreign_request": "foreign_request=0",
+      "device_os": "device_os=windows"
+    }
+  },
+  "low_lime_fidelity": {
+    "obs": 1,
+    "test_row": 63245,
+    "fraud_label": 0,
+    "model_proba": 0.0008835895569063723,
+    "flagged": 0,
+    "lime_r2": 0.16659410335099667,
+    "lime_local_pred": -0.006365152786986728,
+    "lime_abs_gap": 0.0072487423438931005,
+    "shap_base_value": 0.010384904073920407,
+    "shap_reconstructed": 0.0008835896029481295,
+    "shap_abs_error": 4.604175721234505e-11,
+    "top3_lime": "has_other_cards, device_distinct_emails_8w, keep_alive_session",
+    "top3_shap": "prev_address_months_count, housing_status, current_address_months_count",
+    "shared_top3": "",
+    "top3_agreement": 0.0,
+    "direction_agreement": NaN,
+    "spearman_abs_importance": 0.4507389162561577,
+    "direction_by_feature": {},
+    "lime_rules_top5": {
+      "has_other_cards": "has_other_cards=0",
+      "device_distinct_emails_8w": "device_distinct_emails_8w <= 1.00",
+      "keep_alive_session": "keep_alive_session=1"
+    }
+  },
+  "substantial_disagreement": {
+    "obs": 29,
+    "test_row": 193427,
+    "fraud_label": 0,
+    "model_proba": 0.008261609822511673,
+    "flagged": 0,
+    "lime_r2": 0.20515822117656402,
+    "lime_local_pred": 0.008174853668311156,
+    "lime_abs_gap": 8.675615420051727e-05,
+    "shap_base_value": 0.010384904073920407,
+    "shap_reconstructed": 0.008261635580699006,
+    "shap_abs_error": 2.575818733308033e-08,
+    "top3_lime": "source, has_other_cards, phone_home_valid",
+    "top3_shap": "device_os, date_of_birth_distinct_emails_4w, housing_status",
+    "shared_top3": "",
+    "top3_agreement": 0.0,
+    "direction_agreement": NaN,
+    "spearman_abs_importance": 0.25320197044334974,
+    "direction_by_feature": {},
+    "lime_rules_top5": {
+      "source": "source=INTERNET",
+      "has_other_cards": "has_other_cards=0",
+      "phone_home_valid": "phone_home_valid=0"
+    }
+  }
+}

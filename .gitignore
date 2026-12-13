@@ -1,0 +1,23 @@
+# data (1 GB+, download from Kaggle; see data/README.md)
+data/*.csv
+# environments / caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+# raw Kaggle download (unzipped into artifacts/)
+artifacts.zip
+# course brief (not for the public repo)
+Project 2 - MLOps and ExplainableML.pdf
+# processed data is reproducible from notebook 01 (and is uploaded to Kaggle, not GitHub)
+data/processed/
+# local test-run outputs of the training notebook
+notebooks/artifacts_out/
+# unrelated course material
+Deep-Learning-RNN.pdf
+# raw Kaggle download (copied into artifacts/)
+results/
+data/processed.zip
+# server secrets/config
+.env

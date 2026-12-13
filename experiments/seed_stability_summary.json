@@ -1,0 +1,179 @@
+{
+  "obs": 28,
+  "1000": {
+    "mean_pairwise_jaccard_top5": 0.5714285714285714,
+    "features_in_all_top5": [
+      "device_os",
+      "housing_status",
+      "income"
+    ],
+    "features_in_any_top5": [
+      "customer_age",
+      "days_since_request",
+      "device_distinct_emails_8w",
+      "device_os",
+      "foreign_request",
+      "has_other_cards",
+      "housing_status",
+      "income",
+      "name_email_similarity",
+      "phone_home_valid"
+    ],
+    "top1_per_seed": [
+      "housing_status",
+      "housing_status",
+      "housing_status",
+      "housing_status",
+      "housing_status"
+    ],
+    "sign_consistency": {
+      "customer_age": 1.0,
+      "days_since_request": 1.0,
+      "device_distinct_emails_8w": 1.0,
+      "device_os": 1.0,
+      "foreign_request": 0.8,
+      "has_other_cards": 1.0,
+      "housing_status": 1.0,
+      "income": 1.0,
+      "name_email_similarity": 1.0,
+      "phone_home_valid": 1.0
+    },
+    "weight_mean": {
+      "customer_age": 0.008679,
+      "days_since_request": 0.010237,
+      "device_distinct_emails_8w": -0.006488,
+      "device_os": 0.019893,
+      "foreign_request": -0.005561,
+      "has_other_cards": 0.010799,
+      "housing_status": 0.02653,
+      "income": 0.01577,
+      "name_email_similarity": 0.013867,
+      "phone_home_valid": 0.011364
+    },
+    "weight_std": {
+      "customer_age": 0.002193,
+      "days_since_request": 0.002362,
+      "device_distinct_emails_8w": 0.007329,
+      "device_os": 0.002703,
+      "foreign_request": 0.006749,
+      "has_other_cards": 0.001567,
+      "housing_status": 0.006425,
+      "income": 0.001126,
+      "name_email_similarity": 0.001345,
+      "phone_home_valid": 0.001349
+    },
+    "r2_mean": 0.2946981839997747,
+    "r2_std": 0.011463854746478212
+  },
+  "5000": {
+    "mean_pairwise_jaccard_top5": 0.6047619047619048,
+    "features_in_all_top5": [
+      "device_os",
+      "housing_status",
+      "income"
+    ],
+    "features_in_any_top5": [
+      "device_distinct_emails_8w",
+      "device_os",
+      "foreign_request",
+      "has_other_cards",
+      "housing_status",
+      "income",
+      "name_email_similarity",
+      "phone_home_valid"
+    ],
+    "top1_per_seed": [
+      "housing_status",
+      "housing_status",
+      "housing_status",
+      "housing_status",
+      "housing_status"
+    ],
+    "sign_consistency": {
+      "device_distinct_emails_8w": 1.0,
+      "device_os": 1.0,
+      "foreign_request": 1.0,
+      "has_other_cards": 1.0,
+      "housing_status": 1.0,
+      "income": 1.0,
+      "name_email_similarity": 1.0,
+      "phone_home_valid": 1.0
+    },
+    "weight_mean": {
+      "device_distinct_emails_8w": -0.009774,
+      "device_os": 0.015893,
+      "foreign_request": -0.007552,
+      "has_other_cards": 0.010722,
+      "housing_status": 0.01983,
+      "income": 0.013019,
+      "name_email_similarity": 0.0107,
+      "phone_home_valid": 0.009986
+    },
+    "weight_std": {
+      "device_distinct_emails_8w": 0.0031,
+      "device_os": 0.000603,
+      "foreign_request": 0.002538,
+      "has_other_cards": 0.000478,
+      "housing_status": 0.00128,
+      "income": 0.001305,
+      "name_email_similarity": 0.000715,
+      "phone_home_valid": 0.000363
+    },
+    "r2_mean": 0.3282827434700132,
+    "r2_std": 0.006803696234963614
+  },
+  "10000": {
+    "mean_pairwise_jaccard_top5": 0.7333333333333333,
+    "features_in_all_top5": [
+      "device_os",
+      "has_other_cards",
+      "housing_status",
+      "income"
+    ],
+    "features_in_any_top5": [
+      "device_distinct_emails_8w",
+      "device_os",
+      "has_other_cards",
+      "housing_status",
+      "income",
+      "name_email_similarity",
+      "prev_address_months_count"
+    ],
+    "top1_per_seed": [
+      "housing_status",
+      "housing_status",
+      "housing_status",
+      "housing_status",
+      "housing_status"
+    ],
+    "sign_consistency": {
+      "device_distinct_emails_8w": 1.0,
+      "device_os": 1.0,
+      "has_other_cards": 1.0,
+      "housing_status": 1.0,
+      "income": 1.0,
+      "name_email_similarity": 1.0,
+      "prev_address_months_count": 1.0
+    },
+    "weight_mean": {
+      "device_distinct_emails_8w": -0.009691,
+      "device_os": 0.015201,
+      "has_other_cards": 0.010432,
+      "housing_status": 0.018845,
+      "income": 0.012515,
+      "name_email_similarity": 0.009702,
+      "prev_address_months_count": 0.009542
+    },
+    "weight_std": {
+      "device_distinct_emails_8w": 0.001949,
+      "device_os": 0.000974,
+      "has_other_cards": 0.000439,
+      "housing_status": 0.000966,
+      "income": 0.000768,
+      "name_email_similarity": 0.001092,
+      "prev_address_months_count": 0.000451
+    },
+    "r2_mean": 0.33700378296834305,
+    "r2_std": 0.011312644753374382
+  }
+}

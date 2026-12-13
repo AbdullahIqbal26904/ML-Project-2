@@ -1,0 +1,16 @@
+# Whitelist: only what the app needs at runtime goes into the build context.
+*
+!requirements.txt
+!.streamlit/
+!src/
+!app/
+!artifacts/
+
+# not needed at inference (training records, pickles, notebook-only files)
+artifacts/experiments
+artifacts/figures
+artifacts/*.joblib
+artifacts/requirements_kaggle.txt
+**/__pycache__
+**/*.pyc
+**/.DS_Store

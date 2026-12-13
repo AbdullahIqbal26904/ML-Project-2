@@ -1,0 +1,81 @@
+{
+  "train_rows": 675666,
+  "n_features": 29,
+  "train_fraud_rate": 0.009975342846909568,
+  "fraud_rate_by_month": {
+    "0": 0.011325883418906675,
+    "1": 0.009387243378780755,
+    "2": 0.008745866154666044,
+    "3": 0.009222451900143107,
+    "4": 0.011371200789405674,
+    "5": 0.01182504630289215,
+    "6": 0.013405073589231566,
+    "7": 0.014745515938167962
+  },
+  "missing_codes": [
+    {
+      "feature": "intended_balcon_amount",
+      "missing_rate": 0.73076,
+      "fraud_rate_missing": 0.01187,
+      "fraud_rate_present": 0.00482,
+      "fraud_ratio_missing_vs_present": 2.46309
+    },
+    {
+      "feature": "prev_address_months_count",
+      "missing_rate": 0.69547,
+      "fraud_rate_missing": 0.01313,
+      "fraud_rate_present": 0.00277,
+      "fraud_ratio_missing_vs_present": 4.73977
+    },
+    {
+      "feature": "bank_months_count",
+      "missing_rate": 0.25499,
+      "fraud_rate_missing": 0.01485,
+      "fraud_rate_present": 0.00831,
+      "fraud_ratio_missing_vs_present": 1.78714
+    },
+    {
+      "feature": "current_address_months_count",
+      "missing_rate": 0.00418,
+      "fraud_rate_missing": 0.00283,
+      "fraud_rate_present": 0.01001,
+      "fraud_ratio_missing_vs_present": 0.28283
+    },
+    {
+      "feature": "session_length_in_minutes",
+      "missing_rate": 0.00189,
+      "fraud_rate_missing": 0.00782,
+      "fraud_rate_present": 0.00998,
+      "fraud_ratio_missing_vs_present": 0.78409
+    },
+    {
+      "feature": "device_distinct_emails_8w",
+      "missing_rate": 0.00041,
+      "fraud_rate_missing": 0.01087,
+      "fraud_rate_present": 0.00997,
+      "fraud_ratio_missing_vs_present": 1.08968
+    }
+  ],
+  "top_target_correlations": {
+    "credit_risk_score": 0.0656,
+    "proposed_credit_limit": 0.0634,
+    "customer_age": 0.0627,
+    "keep_alive_session": -0.0467,
+    "date_of_birth_distinct_emails_4w": -0.0449,
+    "income": 0.0398,
+    "name_email_similarity": -0.0356,
+    "device_distinct_emails_8w": 0.0351,
+    "current_address_months_count": 0.0348,
+    "has_other_cards": -0.0334
+  },
+  "top_feature_pairs": {
+    "credit_risk_score ~ proposed_credit_limit": 0.6192,
+    "customer_age ~ date_of_birth_distinct_emails_4w": -0.452,
+    "velocity_6h ~ velocity_24h": 0.3576,
+    "velocity_24h ~ velocity_4w": 0.3307,
+    "phone_home_valid ~ phone_mobile_valid": -0.3018,
+    "prev_address_months_count ~ current_address_months_count": -0.2679,
+    "velocity_6h ~ velocity_4w": 0.2434,
+    "customer_age ~ phone_home_valid": 0.2252
+  }
+}

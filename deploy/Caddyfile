@@ -1,0 +1,7 @@
+# DOMAIN is injected by docker-compose: a real domain (e.g. fraud.example.com) gets automatic HTTPS
+# from Let's Encrypt; ":80" serves plain HTTP on the server's IP address.
+{$DOMAIN} {
+	encode zstd gzip
+	# Streamlit uses WebSockets; Caddy proxies them automatically.
+	reverse_proxy app:8501
+}

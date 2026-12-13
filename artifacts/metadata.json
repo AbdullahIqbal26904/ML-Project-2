@@ -1,0 +1,574 @@
+{
+  "project": "BAF fraud detection - explainable ML app",
+  "dataset": "Feedzai Bank Account Fraud (NeurIPS 2022), Base.csv (processed by notebook 01)",
+  "target": "fraud_bool",
+  "positive_class": "fraud (1)",
+  "feature_order": [
+    "income",
+    "name_email_similarity",
+    "prev_address_months_count",
+    "current_address_months_count",
+    "customer_age",
+    "days_since_request",
+    "intended_balcon_amount",
+    "payment_type",
+    "zip_count_4w",
+    "velocity_6h",
+    "velocity_24h",
+    "velocity_4w",
+    "bank_branch_count_8w",
+    "date_of_birth_distinct_emails_4w",
+    "employment_status",
+    "credit_risk_score",
+    "email_is_free",
+    "housing_status",
+    "phone_home_valid",
+    "phone_mobile_valid",
+    "bank_months_count",
+    "has_other_cards",
+    "proposed_credit_limit",
+    "foreign_request",
+    "source",
+    "session_length_in_minutes",
+    "device_os",
+    "keep_alive_session",
+    "device_distinct_emails_8w"
+  ],
+  "categorical": [
+    "payment_type",
+    "employment_status",
+    "housing_status",
+    "source",
+    "device_os"
+  ],
+  "binary": [
+    "email_is_free",
+    "phone_home_valid",
+    "phone_mobile_valid",
+    "has_other_cards",
+    "foreign_request",
+    "keep_alive_session"
+  ],
+  "numeric": [
+    "income",
+    "name_email_similarity",
+    "prev_address_months_count",
+    "current_address_months_count",
+    "customer_age",
+    "days_since_request",
+    "intended_balcon_amount",
+    "zip_count_4w",
+    "velocity_6h",
+    "velocity_24h",
+    "velocity_4w",
+    "bank_branch_count_8w",
+    "date_of_birth_distinct_emails_4w",
+    "credit_risk_score",
+    "bank_months_count",
+    "proposed_credit_limit",
+    "session_length_in_minutes",
+    "device_distinct_emails_8w"
+  ],
+  "missing_neg1_cols": [
+    "prev_address_months_count",
+    "current_address_months_count",
+    "bank_months_count",
+    "session_length_in_minutes",
+    "device_distinct_emails_8w"
+  ],
+  "missing_negative_cols": [
+    "intended_balcon_amount"
+  ],
+  "dropped_constant_cols": [
+    "device_fraud_count"
+  ],
+  "category_map": {
+    "payment_type": [
+      "AA",
+      "AB",
+      "AC",
+      "AD",
+      "AE"
+    ],
+    "employment_status": [
+      "CA",
+      "CB",
+      "CC",
+      "CD",
+      "CE",
+      "CF",
+      "CG"
+    ],
+    "housing_status": [
+      "BA",
+      "BB",
+      "BC",
+      "BD",
+      "BE",
+      "BF",
+      "BG"
+    ],
+    "source": [
+      "INTERNET",
+      "TELEAPP"
+    ],
+    "device_os": [
+      "linux",
+      "macintosh",
+      "other",
+      "windows",
+      "x11"
+    ]
+  },
+  "features": {
+    "income": {
+      "type": "numeric",
+      "min": 0.1,
+      "max": 0.9,
+      "median": 0.6000000000000001,
+      "q01": 0.1,
+      "q99": 0.9,
+      "is_integer": false,
+      "missing_code": null,
+      "missing_rate_train": 0.0,
+      "default": 0.6000000000000001
+    },
+    "name_email_similarity": {
+      "type": "numeric",
+      "min": 1.4345504845275636e-06,
+      "max": 0.9999993177937188,
+      "median": 0.5063081216734848,
+      "q01": 0.019558067756123645,
+      "q99": 0.9975291765942693,
+      "is_integer": false,
+      "missing_code": null,
+      "missing_rate_train": 0.0,
+      "default": 0.5063081216734848
+    },
+    "prev_address_months_count": {
+      "type": "numeric",
+      "min": 5.0,
+      "max": 377.0,
+      "median": 32.0,
+      "q01": 8.0,
+      "q99": 318.0,
+      "is_integer": true,
+      "missing_code": -1,
+      "missing_rate_train": 0.6954723191636104,
+      "default": 32.0
+    },
+    "current_address_months_count": {
+      "type": "numeric",
+      "min": 0.0,
+      "max": 425.0,
+      "median": 51.0,
+      "q01": 1.0,
+      "q99": 371.0,
+      "is_integer": true,
+      "missing_code": -1,
+      "missing_rate_train": 0.004184019915165186,
+      "default": 51.0
+    },
+    "customer_age": {
+      "type": "numeric",
+      "min": 10.0,
+      "max": 90.0,
+      "median": 30.0,
+      "q01": 10.0,
+      "q99": 60.0,
+      "is_integer": true,
+      "missing_code": null,
+      "missing_rate_train": 0.0,
+      "default": 30.0
+    },
+    "days_since_request": {
+      "type": "numeric",
+      "min": 4.036859788721786e-09,
+      "max": 76.58147717238822,
+      "median": 0.0153860429355409,
+      "q01": 0.0002821198275270701,
+      "q99": 22.715342362887203,
+      "is_integer": false,
+      "missing_code": null,
+      "missing_rate_train": 0.0,
+      "default": 0.0153860429355409
+    },
+    "intended_balcon_amount": {
+      "type": "numeric",
+      "min": 0.0001807800022068,
+      "max": 112.9569276953714,
+      "median": 32.46064011338377,
+      "q01": 1.6307281189656595,
+      "q99": 105.85561950185233,
+      "is_integer": false,
+      "missing_code": "negative",
+      "missing_rate_train": 0.7307619445110454,
+      "default": 32.46064011338377
+    },
+    "payment_type": {
+      "type": "categorical",
+      "categories": [
+        "AA",
+        "AB",
+        "AC",
+        "AD",
+        "AE"
+      ],
+      "default": "AB"
+    },
+    "zip_count_4w": {
+      "type": "numeric",
+      "min": 1.0,
+      "max": 6700.0,
+      "median": 1414.0,
+      "q01": 319.0,
+      "q99": 5189.0,
+      "is_integer": true,
+      "missing_code": null,
+      "missing_rate_train": 0.0,
+      "default": 1414.0
+    },
+    "velocity_6h": {
+      "type": "numeric",
+      "min": -130.45692803910583,
+      "max": 16715.565404174275,
+      "median": 6274.609077430165,
+      "q01": 857.9240065630507,
+      "q99": 14278.323106438711,
+      "is_integer": false,
+      "missing_code": null,
+      "missing_rate_train": 0.0,
+      "default": 6274.609077430165
+    },
+    "velocity_24h": {
+      "type": "numeric",
+      "min": 1376.778650301257,
+      "max": 9506.896596111665,
+      "median": 5145.689341513138,
+      "q01": 2636.8107292134428,
+      "q99": 8767.670133318034,
+      "is_integer": false,
+      "missing_code": null,
+      "missing_rate_train": 0.0,
+      "default": 5145.689341513138
+    },
+    "velocity_4w": {
+      "type": "numeric",
+      "min": 2975.540227165919,
+      "max": 6994.764200834217,
+      "median": 5214.324218678308,
+      "q01": 3437.0463448350233,
+      "q99": 6799.271038139213,
+      "is_integer": false,
+      "missing_code": null,
+      "missing_rate_train": 0.0,
+      "default": 5214.324218678308
+    },
+    "bank_branch_count_8w": {
+      "type": "numeric",
+      "min": 0.0,
+      "max": 2381.0,
+      "median": 10.0,
+      "q01": 0.0,
+      "q99": 1984.0,
+      "is_integer": true,
+      "missing_code": null,
+      "missing_rate_train": 0.0,
+      "default": 10.0
+    },
+    "date_of_birth_distinct_emails_4w": {
+      "type": "numeric",
+      "min": 0.0,
+      "max": 39.0,
+      "median": 10.0,
+      "q01": 1.0,
+      "q99": 24.0,
+      "is_integer": true,
+      "missing_code": null,
+      "missing_rate_train": 0.0,
+      "default": 10.0
+    },
+    "employment_status": {
+      "type": "categorical",
+      "categories": [
+        "CA",
+        "CB",
+        "CC",
+        "CD",
+        "CE",
+        "CF",
+        "CG"
+      ],
+      "default": "CA"
+    },
+    "credit_risk_score": {
+      "type": "numeric",
+      "min": -170.0,
+      "max": 389.0,
+      "median": 117.0,
+      "q01": -25.0,
+      "q99": 305.0,
+      "is_integer": true,
+      "missing_code": null,
+      "missing_rate_train": 0.0,
+      "default": 117.0
+    },
+    "email_is_free": {
+      "type": "binary",
+      "default": 1
+    },
+    "housing_status": {
+      "type": "categorical",
+      "categories": [
+        "BA",
+        "BB",
+        "BC",
+        "BD",
+        "BE",
+        "BF",
+        "BG"
+      ],
+      "default": "BC"
+    },
+    "phone_home_valid": {
+      "type": "binary",
+      "default": 0
+    },
+    "phone_mobile_valid": {
+      "type": "binary",
+      "default": 1
+    },
+    "bank_months_count": {
+      "type": "numeric",
+      "min": 1.0,
+      "max": 32.0,
+      "median": 15.0,
+      "q01": 1.0,
+      "q99": 31.0,
+      "is_integer": true,
+      "missing_code": -1,
+      "missing_rate_train": 0.2549884114340517,
+      "default": 15.0
+    },
+    "has_other_cards": {
+      "type": "binary",
+      "default": 0
+    },
+    "proposed_credit_limit": {
+      "type": "numeric",
+      "min": 190.0,
+      "max": 2100.0,
+      "median": 200.0,
+      "q01": 200.0,
+      "q99": 1500.0,
+      "is_integer": true,
+      "missing_code": null,
+      "missing_rate_train": 0.0,
+      "default": 200.0
+    },
+    "foreign_request": {
+      "type": "binary",
+      "default": 0
+    },
+    "source": {
+      "type": "categorical",
+      "categories": [
+        "INTERNET",
+        "TELEAPP"
+      ],
+      "default": "INTERNET"
+    },
+    "session_length_in_minutes": {
+      "type": "numeric",
+      "min": 0.0032623528255633,
+      "max": 85.89914319274027,
+      "median": 5.3270028224720285,
+      "q01": 0.8132768322878774,
+      "q99": 46.20148330455914,
+      "is_integer": false,
+      "missing_code": -1,
+      "missing_rate_train": 0.0018914670858086687,
+      "default": 5.3270028224720285
+    },
+    "device_os": {
+      "type": "categorical",
+      "categories": [
+        "linux",
+        "macintosh",
+        "other",
+        "windows",
+        "x11"
+      ],
+      "default": "linux"
+    },
+    "keep_alive_session": {
+      "type": "binary",
+      "default": 1
+    },
+    "device_distinct_emails_8w": {
+      "type": "numeric",
+      "min": 0.0,
+      "max": 2.0,
+      "median": 1.0,
+      "q01": 1.0,
+      "q99": 2.0,
+      "is_integer": true,
+      "missing_code": -1,
+      "missing_rate_train": 0.0004084858495173651,
+      "default": 1.0
+    }
+  },
+  "model_type": "xgboost",
+  "model_name": "XGBoost",
+  "model_file": "model_xgb.json",
+  "best_iteration": 1141,
+  "best_params": {
+    "learning_rate": 0.038394092870305235,
+    "max_depth": 3,
+    "min_child_weight": 3.4802835008878956,
+    "subsample": 0.8720329757388843,
+    "colsample_bytree": 0.5779140046701327,
+    "gamma": 1.3573243644017614,
+    "reg_lambda": 0.02029015667761901,
+    "reg_alpha": 4.582583734645362,
+    "scale_pos_weight": 1.2968901631090246
+  },
+  "output_scale": "probability of fraud (class 1)",
+  "threshold": 0.039503827691078186,
+  "threshold_rule": "5% FPR on validation month 5",
+  "split": {
+    "train": {
+      "months": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "rows": 675666,
+      "frauds": 6740,
+      "fraud_rate": 0.009975342846909568
+    },
+    "validation": {
+      "months": [
+        5
+      ],
+      "rows": 119323,
+      "frauds": 1411,
+      "fraud_rate": 0.01182504630289215
+    },
+    "test": {
+      "months": [
+        6,
+        7
+      ],
+      "rows": 205011,
+      "frauds": 2878,
+      "fraud_rate": 0.014038271117159567
+    }
+  },
+  "seed": 42,
+  "val_metrics": {
+    "LogisticRegression": {
+      "pr_auc": 0.1582634326748131,
+      "roc_auc": 0.8833549437029256,
+      "recall_at_5pct_fpr": 0.5074415308291992
+    },
+    "LightGBM": {
+      "pr_auc": 0.19806046458298437,
+      "roc_auc": 0.8988951038886932,
+      "recall_at_5pct_fpr": 0.5442948263642806
+    },
+    "XGBoost": {
+      "pr_auc": 0.1981327160236611,
+      "roc_auc": 0.8993515398503293,
+      "recall_at_5pct_fpr": 0.5598866052445074
+    },
+    "RandomForest": {
+      "pr_auc": 0.15044543222350842,
+      "roc_auc": 0.8775477383967449,
+      "recall_at_5pct_fpr": 0.5053153791637137
+    }
+  },
+  "test_metrics": {
+    "LogisticRegression": {
+      "pr_auc": 0.16309914188174468,
+      "roc_auc": 0.8816450904130383,
+      "recall_at_5pct_fpr": 0.5079916608756081,
+      "threshold": 0.028628857162126937,
+      "precision": 0.1290380473797559,
+      "recall": 0.4996525364836692,
+      "f1": 0.20510626158893164,
+      "fpr": 0.04801788921155872,
+      "tp": 1438,
+      "fp": 9706,
+      "fn": 1440,
+      "tn": 192427
+    },
+    "LightGBM": {
+      "pr_auc": 0.20054270938734042,
+      "roc_auc": 0.8954166427971327,
+      "recall_at_5pct_fpr": 0.5559416261292565,
+      "threshold": 0.03538300150760463,
+      "precision": 0.1203925999152662,
+      "recall": 0.5924252953439889,
+      "f1": 0.20011737089201878,
+      "fpr": 0.06162774015128653,
+      "tp": 1705,
+      "fp": 12457,
+      "fn": 1173,
+      "tn": 189676
+    },
+    "XGBoost": {
+      "pr_auc": 0.20038696264890682,
+      "roc_auc": 0.8960075067989193,
+      "recall_at_5pct_fpr": 0.5524669909659485,
+      "threshold": 0.039503827691078186,
+      "precision": 0.12104666004822011,
+      "recall": 0.5931202223766504,
+      "f1": 0.20106007067137813,
+      "fpr": 0.06132101141327739,
+      "tp": 1707,
+      "fp": 12395,
+      "fn": 1171,
+      "tn": 189738
+    },
+    "RandomForest": {
+      "pr_auc": 0.155056361861803,
+      "roc_auc": 0.8763953793116084,
+      "recall_at_5pct_fpr": 0.49895760945100764,
+      "threshold": 0.24605748440281436,
+      "precision": 0.12154971732623877,
+      "recall": 0.5079916608756081,
+      "f1": 0.19616261907956528,
+      "fpr": 0.05227251364200799,
+      "tp": 1462,
+      "fp": 10566,
+      "fn": 1416,
+      "tn": 191567
+    }
+  },
+  "baseline_params": {
+    "LogisticRegression": {
+      "C": 0.1,
+      "class_weight": "None"
+    },
+    "RandomForest": {
+      "min_samples_leaf": 20
+    }
+  },
+  "train_fraud_rate": 0.009975342846909568,
+  "versions": {
+    "python": "3.13.16",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.6.1",
+    "lightgbm": "4.6.0",
+    "xgboost": "3.4.1",
+    "optuna": "5.1.0",
+    "joblib": "1.6.0",
+    "matplotlib": "3.10.0",
+    "pyarrow": "23.0.1",
+    "shap": "0.54.1"
+  }
+}

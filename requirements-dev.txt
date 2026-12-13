@@ -1,0 +1,5 @@
+# Extra packages for running the notebooks locally (app deps are in requirements.txt)
+-r requirements.txt
+ipykernel==7.4.0
+nbconvert==7.18.0
+optuna==5.1.0
